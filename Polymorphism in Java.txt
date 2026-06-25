@@ -1,0 +1,49 @@
+class Animal 
+{
+    void sound() 
+    {
+        System.out.println("An animal sleep");
+    }
+    void sound(String type) {
+        System.out.println("Animal sound: " + type);
+    }
+}
+class Dog extends Animal 
+{
+    void sound(String type) 
+    {
+        System.out.println("Dog barking is: " + type);
+    }
+}
+class Cat extends Animal 
+{
+    void sound(String type) 
+    {
+        System.out.println("Cat is: " + type);
+    }
+}
+class Tiger extends Animal 
+{
+    void action(String type) 
+    {
+        System.out.println("Tiger is: " + type);
+    }
+}
+public class Main 
+{
+    public static void main(String[] args) 
+    {
+        Animal a = new Animal();
+        Dog d = new Dog();
+        Animal poly = new Dog();
+        Cat c = new Cat();
+        Tiger t = new Tiger(); 
+        a.sound();
+        a.sound("Generic");
+        d.sound("Loud"); 
+        poly.sound("Soft");
+        c.sound();
+        t.action("Roaming");
+        t.action("Climbing");
+    }
+}
